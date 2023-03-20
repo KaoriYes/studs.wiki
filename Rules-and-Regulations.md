@@ -12,8 +12,9 @@ Om orde te hebben, zijn regels en guidelines nodig. We werken in een groep van v
 * De branch naam wordt in de volgende structuur neergezet:
 > Naam/afkorting_functie;
 * Git mergen van branches moet gedaan worden met minimaal 2 approvals;
+* De master branch is alleen voor de eindproducten, dus alleen voor de werkende versie van de applicatie en GEEN 
 
-## Code regels
+## Code standaarden
 * We maken gebruik van de volgende modules:
   1. dotEnv
   2. Node(mon)
@@ -21,4 +22,15 @@ Om orde te hebben, zijn regels en guidelines nodig. We werken in een groep van v
   4. Body-Parser
   5. Multer
   6. (Evt.) Request
-* Linter/regels
+
+* Linter/regels: In dit geval gebruiken we de Eslin Configuratie van Bart, waarbij ```;``` van belang zijn.
+* Variabele namen:``` Variabelen```, ```functies``` EN ```classes/ID's``` worden in camelCase geschreven.
+* Commentaar: Commentaar wordt in de volgende structuur neergezet:
+> // Naam/afkorting + ["commentaar"];
+* Formatter: Beautify.
+
+## Database standaarden
+* We maken gebruik van de volgende modules:
+> MongoDB
+* Database naam: ```"studsdb"```
+* Database beheerder: ***Bart***
