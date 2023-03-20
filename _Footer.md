@@ -1,1 +1,1 @@
-CMD Tec 1 Team C - STUDS
+CMD Tech 1 Team C - STUDS
