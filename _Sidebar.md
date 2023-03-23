@@ -8,3 +8,6 @@
 
 ## Theorie
 * [MvC](https://github.com/Bart-Spons/BlokTech/wiki/Idea-&-Concept)
+
+## Voortgang
+* [Week 1](https://github.com/Bart-Spons/BlokTech/wiki/Idea-&-Concept)
