@@ -7,6 +7,7 @@
 * [Interface](https://github.com/cmda-bt/pt-course-21-22/wiki/interface)
 
 ## Theorie
+* [Sessions](https://github.com/Bart-Spons/BlokTech/wiki/Idea-&-Concept)
 * [MvC](https://github.com/Bart-Spons/BlokTech/wiki/Idea-&-Concept)
 
 ## Voortgang
