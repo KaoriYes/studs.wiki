@@ -34,3 +34,4 @@ Om orde te hebben, zijn regels en guidelines nodig. We werken in een groep van v
 > MongoDB
 * Database naam: ```"studsdb"```
 * Database beheerder: ***Bart***
+* Database: Mongoose;
