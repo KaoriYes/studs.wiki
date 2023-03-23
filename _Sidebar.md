@@ -8,4 +8,3 @@
 
 ## Theorie
 * [MvC](https://github.com/Bart-Spons/BlokTech/wiki/Idea-&-Concept)
-* [Target Audience](https://github.com/Bart-Spons/BlokTech/wiki/Target-audience)
