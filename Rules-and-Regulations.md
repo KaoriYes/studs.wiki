@@ -25,7 +25,7 @@ Om orde te hebben, zijn regels en guidelines nodig. We werken in een groep van v
 
 * Linter/regels: In dit geval gebruiken we de Eslin Configuratie van Bart, waarbij ```;``` van belang zijn.
 * We gaan gebruik maken van ```''``` en NIET ```""```, single tags
-      const voorbeeld = document.queryselector('goedVoorbeeld');
+> const voorbeeld = document.queryselector('goedVoorbeeld');
 * Variabele namen:``` Variabelen```, ```functies``` EN ```classes/ID's``` worden in camelCase geschreven.
 * Commentaar: Commentaar wordt in de volgende structuur neergezet:
 > // Naam/afkorting + ["commentaar"];
