@@ -32,8 +32,7 @@ Om orde te hebben, zijn regels en guidelines nodig. We werken in een groep van v
 * Formatter: Beautify.
 
 ## Database standaarden
-* We maken gebruik van de volgende modules:
-> MongoDB
+* We maken gebruik van de volgende databse:
+> Mongoose
 * Database naam: ```"studsdb"```
 * Database beheerder: ***Bart***
-* Database: Mongoose;
