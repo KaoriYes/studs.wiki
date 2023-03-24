@@ -9,6 +9,7 @@
 
 ## Voortgang
 * [Week 1](https://github.com/Bart-Spons/BlokTech/wiki/Idea-&-Concept)
+* [Week 2](https://github.com/Bart-Spons/BlokTech/wiki/Idea-&-Concept)
 
 ## Configuration
 * [Rules](https://github.com/KaoriYes/studs/wiki/Rules-and-Regulations)
