@@ -18,7 +18,7 @@
 ## Taakverdeling
 * [Quinten](https://github.com/Bart-Spons/BlokTech/wiki/Idea-&-Concept)
 * [Ali](https://github.com/Bart-Spons/BlokTech/wiki/Requirements)
-* [Bart](https://github.com/Bart-Spons/BlokTech/wiki/Idea-&-Concept)
+* [Bart](https://github.com/KaoriYes/studs/wiki/Bart)
 * [Ufuk](https://github.com/Bart-Spons/BlokTech/wiki/Requirements)
 * [Sven](https://github.com/Bart-Spons/BlokTech/wiki/Idea-&-Concept)
 
