@@ -14,6 +14,7 @@
 ## Configuration
 * [Rules](https://github.com/KaoriYes/studs/wiki/Rules-and-Regulations)
 * [Requirements](https://github.com/Bart-Spons/BlokTech/wiki/Requirements)
+* [Database](https://github.com/Bart-Spons/BlokTech/wiki/Requirements)
 
 ## Taakverdeling
 * [Quinten](https://github.com/Bart-Spons/BlokTech/wiki/Idea-&-Concept)
