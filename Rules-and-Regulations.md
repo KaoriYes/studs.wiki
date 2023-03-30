@@ -33,6 +33,6 @@ Om orde te hebben, zijn regels en guidelines nodig. We werken in een groep van v
 
 ## Database standaarden
 * We maken gebruik van de volgende databse:
-> Mongoose
+> MongoDB
 * Database naam: ```"studsdb"```
 * Database beheerder: ***Bart***
