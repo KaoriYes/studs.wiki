@@ -8,6 +8,24 @@ Een voorbeeld van een service die uitlogt na een bepaalde tijd van inactiviteit 
 
 
 
+## In onze app
+We moeten gebruik maken van sessions in onze webapp. Dit komt omdat er een aantal dingen zijn die we willen onthouden van de gebruiker. Zo willen we bijvoorbeeld onthouden of de gebruiker is ingelogd of niet. Dit is iets dat gecheckt wordt door een sessions: Als een gebruiker inlogd wordt er een sessions aangemaakt, en als de gebruiker uitlogd wordt de sessions verwijderd. 
+Dit is een belangrijk onderdeel van onze webapp, omdat we hiermee kunnen checken of de gebruiker is ingelogd of niet. Dit is belangrijk omdat we niet willen dat iedereen toegang heeft tot de webapp. We willen namelijk dat alleen de gebruikers die een account hebben toegang hebben tot de webapp. 
+De sessions worden opgeslagen in een individuele cookie. Dit is een klein tekstbestand dat op de computer van de gebruiker wordt opgeslagen. De cookie wordt gebruikt om de sessie te identificeren. De cookie wordt opgeslagen op de computer van de gebruiker en wordt automatisch verwijderd wanneer de gebruiker zijn of haar browser sluit. De cookie wordt ook verwijderd wanneer de gebruiker uitlogt.
+We kunnen die cookie gebruiken om de gebruikers gegevens op te halen en acces te geven tot bepaalde sites of juist niet.
+### Database
+We gebruiken een database om de sessions op te slaan. Dit doen we omdat we de sessions willen onthouden. Als we de sessions niet opslaan in een database, dan worden de sessions verwijderd wanneer de gebruiker zijn of haar browser sluit. Dit is niet wat we willen, want we willen dat de gebruiker ingelogd blijft totdat hij of zij uitlogt. 
+![Opgeslagen sessions in de DB](SessionsDB.png)
+### Cookie
+We gebruiken een cookie om de sessions te identificeren. Dit doen we omdat we de sessions willen onthouden. Als we de sessions niet identificeren met een cookie, dan worden de sessions verwijderd wanneer de gebruiker zijn of haar browser sluit. Dit is niet wat we willen, want we willen dat de gebruiker ingelogd blijft totdat hij of zij uitlogt.
+![Cookie in Firefox](Cookie.png)
+
+
+
+
+
 ## Bronnen
 * How a web session is defined in Universal Analytics - Analytics Help. (z.d.). https://support.google.com/analytics/answer/2731565?hl=en#zippy=%2Cin-this-article 
 * DigiD aanvragen. (2023, 24 februari). SeniorWeb.nl. https://www.seniorweb.nl/artikel/digid-aanvragen 
+
+
