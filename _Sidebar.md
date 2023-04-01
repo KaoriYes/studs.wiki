@@ -6,6 +6,7 @@
 * [Sessions](https://github.com/KaoriYes/studs/wiki/Sessions)
 * [MvC](https://github.com/KaoriYes/studs/wiki/MvC)
 * [Chat](https://github.com/KaoriYes/studs/wiki/Chat)
+* [Performance](https://github.com/KaoriYes/studs/wiki/Performance)
 
 ## Voortgang
 * [Week 1](https://github.com/KaoriYes/studs/wiki/week1)
