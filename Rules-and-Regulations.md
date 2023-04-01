@@ -64,9 +64,11 @@ Daarna kan je doorgaan in die section met de volgende structuur:
     body main section.classNaam element { ... } 
 * De CSS wordt gestructureerd van de grooste naar de kleinste elementen. Dus eerst de body, daarna de main, daarna de sections en daarna de elementen, etc. 
 > Als je dit niet doet, kan het zijn dat je de styling van een element niet kan aanpassen omdat het wordt overschreven door een andere styling. 
-* Daarnaast werken we in de CSS van boven naar beneden en van links naar rechts. Dus stel:
-          <section>              <h1></h1>               <p></p>
-          </section>
+* Daarnaast werken we in de CSS van boven naar beneden en van links naar rechts. Dus stel
+> section
+> h1
+> p
+
 Dan schrijven we eerst de styling voor de ```<h1>``` en daarna de styling voor de ```<p>```.
 
 ## Database standaarden
