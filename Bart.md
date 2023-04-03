@@ -2,7 +2,7 @@
 
 Mijn functie was **vakken selecteren en filteren**. De functionaliteit **filteren** had ik ook gebruikt in mijn individuele werk voor BlokTech. Hier kon ik filteren op een positie van een voetballer. Voor dit team project moet ik vanuit de MongoDB database alle vakken van CMD inladen en dan moeten deze gefilterd worden op jaar. 
 
-Ik de eerste week heb ik samen met Ali(teamgenoot) nagedacht hoe we dit het best kunnen gaan vormgeven. Functionaliteit bouwen naar design dat Ali heeft opgeleverd
+Ik de eerste week heb ik samen met Ali(teamgenoot) nagedacht hoe we dit het best kunnen gaan vormgeven. Nadat Ali het design klaar had kon ik beginnen met mijn functie werkend maken en de frontend in de orde maken naar het gewenste design.
 
 ***
 
