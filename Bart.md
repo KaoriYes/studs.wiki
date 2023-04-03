@@ -28,7 +28,7 @@ In het eerste formulier staan 3 buttons, deze filteren de vakken op jaar. De but
 
 `class="<%= (jaar == 1) ? 'active' : '' %>"` 
 
-`<form action="/nextPage" method="post" class="vakken">`
+`<form action="/nextPage" method="post" class="vakken">` -> form gebruiken om de vakken te versturen
 
 ` <ul class="vakken">` -> 5 li per rij
 
