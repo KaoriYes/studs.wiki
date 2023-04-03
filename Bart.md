@@ -24,18 +24,39 @@ Ik de eerste week heb ik samen met Ali(teamgenoot) nagedacht hoe we dit het best
 
 ## Uitleg van de code
 
- 
+* `class="<%= (jaar == 1) ? 'active' : '' %>"` --> In het eerste formulier staan 3 buttons, deze filteren de vakken op jaar. De button die dan aangeklikt wordt veranderd van kleur en filtert de vakken op het juiste jaar.
 
-`class="<%= (jaar == 1) ? 'active' : '' %>"` -> In het eerste formulier staan 3 buttons, deze filteren de vakken op jaar. De button die dan aangeklikt wordt veranderd van kleur en filtert de vakken op het juiste jaar.
+* `<form action="/nextPage" method="post" class="vakken">` --> form gebruiken om de vakken te versturen
 
-`<form action="/nextPage" method="post" class="vakken">` -> form gebruiken om de vakken te versturen
+* ` <ul class="vakken">` --> Alle li's die worden opgehaald uit de database worden als 5 per rij weergegeven.
 
-` <ul class="vakken">` -> Alle li's die worden opgehaald uit de database worden als 5 per rij weergegeven.
+* `  <% for (var i=0; i < vakken.length; i++) { %>` --> ophalen van vakken
 
-`  <% for (var i=0; i < vakken.length; i++) { %>` -> ophalen van vakken
+* ` <li style="--n: <%= vakken.length %>; --i:` --> styling van een vak
 
-` <li style="--n: <%= vakken.length %>; --i:` -> styling van een vak
+* `<input type="checkbox" name="selectedVakken" value="<%= vakken[i] %>" hidden>` --> Vink de checkbox aan die je opgeslagen wilt hebben.
 
-`<input type="checkbox" name="selectedVakken" value="<%= vakken[i] %>" hidden>` -> Vink de checkbox aan die je opgeslagen wilt hebben.
+***
 
+## Server side
 
+<img width="611" alt="image" src="https://user-images.githubusercontent.com/62010539/229554817-ee28f112-d414-4933-8086-be1d4c351b56.png">
+
+## Server side uitleg
+
+### app.get
+
+* `app.get` is voor om alle vakken te laden
+* Dit lukt met behulp van: `collectionVakken.find({}).toArray().then((vakken, jaar) => {` en `const vaknamen = vakken.map((vak) => vak.naam);` Deze twee stukjes code gaan de vakken zoeken in de database
+* Om de vakken weer te geven op de website doe je door: `res.render("filter.ejs", { vakken: vaknamen, jaar, user });`
+
+### app.post voor filter
+
+* De `app.post` zorgt ervoor dat de **filter** wordt toegepast door: `collectionVakken.find({ jaar: selectedJaar }).toArray().then((vakken) => {`
+* De filter renderen doe je door: `res.render("filter.ejs", { vakken: vaknamen, jaar: selectedJaar, user });`
+
+### app.post voor versturen data
+
+* Data doorsturen naar andere pagina doe je door: `app.post("/nextPage", async (req, res) => {`
+* Opslaan in database doe je door: `collectionUsers.updateOne({email: req.session.user.email}, {$set : {  selectedVakken}});`
+* De vakken op de volgende pagina (overzichtspagina) weergeven kun je doen met de volgende code: `res.render("nextPage.ejs", { selectedVakken });`
