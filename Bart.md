@@ -24,13 +24,13 @@ Ik de eerste week heb ik samen met Ali(teamgenoot) nagedacht hoe we dit het best
 
 ## Uitleg van de code
 
-In het eerste formulier staan 3 buttons, deze filteren de vakken op jaar. De button die dan aangeklikt wordt veranderd van kleur, dit komt door: 
+ 
 
-`class="<%= (jaar == 1) ? 'active' : '' %>"` 
+`class="<%= (jaar == 1) ? 'active' : '' %>"` -> In het eerste formulier staan 3 buttons, deze filteren de vakken op jaar. De button die dan aangeklikt wordt veranderd van kleur en filtert de vakken op het juiste jaar.
 
 `<form action="/nextPage" method="post" class="vakken">` -> form gebruiken om de vakken te versturen
 
-` <ul class="vakken">` -> 5 li per rij
+` <ul class="vakken">` -> Alle li's die worden opgehaald uit de database worden als 5 per rij weergegeven.
 
 `  <% for (var i=0; i < vakken.length; i++) { %>` -> ophalen van vakken
 
