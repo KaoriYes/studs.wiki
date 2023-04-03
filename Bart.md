@@ -24,6 +24,18 @@ Ik de eerste week heb ik samen met Ali(teamgenoot) nagedacht hoe we dit het best
 
 ## Uitleg van de code
 
-In het eerste formulier staan 3 buttons, deze filteren de vakken op jaar. De button die dan aangeklikt wordt veranderd van kleur, dit komt door: `class="<%= (jaar == 1) ? 'active' : '' %>"`
+In het eerste formulier staan 3 buttons, deze filteren de vakken op jaar. De button die dan aangeklikt wordt veranderd van kleur, dit komt door: 
+
+`class="<%= (jaar == 1) ? 'active' : '' %>"` 
+
+`<form action="/nextPage" method="post" class="vakken">`
+
+` <ul class="vakken">` -> 5 li per rij
+
+`  <% for (var i=0; i < vakken.length; i++) { %>` -> ophalen van vakken
+
+` <li style="--n: <%= vakken.length %>; --i:` -> styling van een vak
+
+`<input type="checkbox" name="selectedVakken" value="<%= vakken[i] %>" hidden>` -> Vink de checkbox aan die je opgeslagen wilt hebben.
 
 
