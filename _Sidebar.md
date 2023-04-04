@@ -11,6 +11,7 @@
 ## Voortgang
 * [Week 1](https://github.com/KaoriYes/studs/wiki/week1)
 * [Week 2](https://github.com/KaoriYes/studs/wiki/week2)
+* [Week 3](https://github.com/KaoriYes/studs/wiki/week3)
 
 ## Configuration
 * [Rules](https://github.com/KaoriYes/studs/wiki/Rules-and-Regulations)
