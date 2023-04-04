@@ -16,6 +16,10 @@
 * [Rules](https://github.com/KaoriYes/studs/wiki/Rules-and-Regulations)
 * [Requirements](https://github.com/KaoriYes/studs/wiki/Requirements)
 
+## Server side
+* [Templating engine](https://github.com/KaoriYes/studs/wiki/templating-engine)
+* [Database](https://github.com/KaoriYes/studs/wiki/database)
+
 ## Taakverdeling
 * [Quinten](https://github.com/KaoriYes/studs/wiki/Quinten)
 * [Ali](https://github.com/KaoriYes/studs/wiki/Ali)
