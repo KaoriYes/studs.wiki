@@ -28,3 +28,6 @@
 * [Ufuk](https://github.com/KaoriYes/studs/wiki/Ufuk)
 * [Sven](https://github.com/KaoriYes/studs/wiki/Sven)
 
+## Meta
+* [Resources](https://github.com/KaoriYes/studs/wiki/resources)
+
