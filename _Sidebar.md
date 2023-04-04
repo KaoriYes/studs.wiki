@@ -8,11 +8,6 @@
 * [Chat](https://github.com/KaoriYes/studs/wiki/Chat)
 * [Performance](https://github.com/KaoriYes/studs/wiki/Performance)
 
-## Voortgang
-* [Week 1](https://github.com/KaoriYes/studs/wiki/week1)
-* [Week 2](https://github.com/KaoriYes/studs/wiki/week2)
-* [Week 3](https://github.com/KaoriYes/studs/wiki/week3)
-
 ## Configuration
 * [Rules](https://github.com/KaoriYes/studs/wiki/Rules-and-Regulations)
 * [Requirements](https://github.com/KaoriYes/studs/wiki/Requirements)
