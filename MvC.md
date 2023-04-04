@@ -10,4 +10,6 @@ MVC is een veelgebruikt ontwerppatroon in de softwareontwikkeling dat staat voor
 
 Het doel van het MVC-ontwerppatroon is om de verschillende delen van een toepassing te scheiden en zo de ontwikkeling, het onderhoud en de uitbreiding ervan gemakkelijker te maken. Door de delen apart te ontwikkelen en te testen, wordt de toepassing modulair en flexibeler. Zo kunnen updates in het ene deel van de toepassing worden doorgevoerd, zonder dat dit invloed heeft op de andere delen. Al met al zorgt het MVC-ontwerppatroon dus voor meer structuur en overzicht in de softwareontwikkeling.
 
+## Voorbeeld
+
 ![image](https://user-images.githubusercontent.com/62010539/229748477-72fa4cdf-df59-4653-8ab9-d28e443569d3.png)
