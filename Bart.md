@@ -18,11 +18,11 @@ Ik de eerste week heb ik samen met Ali(teamgenoot) nagedacht hoe we dit het best
 
 ***
 
-## EJS code
+## 👨‍💻 EJS code
 
 <img width="970" alt="image" src="https://user-images.githubusercontent.com/62010539/229535207-76d4de8a-8797-4056-b69c-b4f34f4b3c17.png">
 
-## Uitleg van de code
+## 👨‍🔧 Uitleg van de code
 
 * `class="<%= (jaar == 1) ? 'active' : '' %>"` --> In het eerste formulier staan 3 buttons, deze filteren de vakken op jaar. De button die dan aangeklikt wordt veranderd van kleur en filtert de vakken op het juiste jaar.
 
@@ -38,7 +38,7 @@ Ik de eerste week heb ik samen met Ali(teamgenoot) nagedacht hoe we dit het best
 
 ***
 
-## Server side
+## 👨‍💻 Server side
 
 <img width="611" alt="image" src="https://user-images.githubusercontent.com/62010539/229554817-ee28f112-d414-4933-8086-be1d4c351b56.png">
 
