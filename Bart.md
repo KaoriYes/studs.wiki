@@ -1,4 +1,5 @@
-# Algemeen
+
+<img src="https://user-images.githubusercontent.com/118130116/229745663-88f02246-a4ed-419a-99f4-38da58190100.png" width="50%">
 
 Mijn functie was **vakken selecteren en filteren**. De functionaliteit **filteren** had ik ook gebruikt in mijn individuele werk voor BlokTech. Hier kon ik filteren op een positie van een voetballer. Voor dit team project moet ik vanuit de MongoDB database alle vakken van CMD inladen en dan moeten deze gefilterd worden op jaar. 
 
@@ -8,8 +9,7 @@ Ik de eerste week heb ik samen met Ali(teamgenoot) nagedacht hoe we dit het best
 
 ## Design van Ali
 
-<img width="878" alt="image" src="https://user-images.githubusercontent.com/62010539/229533896-3badf9ff-eec0-4f8b-87f1-b81c0409157d.png">
-
+<img src="https://user-images.githubusercontent.com/118130116/229746368-db1f8bca-5c44-471f-a112-3ae948aebdc2.png" width="80%"> 
 ***
 
 ## Mijn webpagina
