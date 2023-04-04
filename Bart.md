@@ -60,3 +60,13 @@ Ik de eerste week heb ik samen met Ali(teamgenoot) nagedacht hoe we dit het best
 * Data doorsturen naar andere pagina doe je door: `app.post("/nextPage", async (req, res) => {`
 * Opslaan in database doe je door: `collectionUsers.updateOne({email: req.session.user.email}, {$set : {  selectedVakken}});`
 * De vakken op de volgende pagina (overzichtspagina) weergeven kun je doen met de volgende code: `res.render("nextPage.ejs", { selectedVakken });`
+
+***
+
+## Styling
+
+<img width="502" alt="image" src="https://user-images.githubusercontent.com/62010539/229723260-daf5befd-0834-465a-8ed7-5d488a4783d5.png">
+
+## Uitleg
+
+Alle vakken worden ingeladen in een `li` die weer in een `ul` staan. Er staan 5 per rij en deze worden dmv `display: flex;` & `flex-wrap: wrap;` afgebroken op het einde van de regel. De laagste `opacity` is `0.5` en de hoogste is `1.0`. Dit wordt berekend door de CSS. De CSS telt de aantal `li` en berekend dan hoeveel opacity elk `li` element erbij moet krijgen. 
