@@ -63,7 +63,7 @@ Ik de eerste week heb ik samen met Ali(teamgenoot) nagedacht hoe we dit het best
 
 ***
 
-## Styling
+## 🎨 Styling
 
 <img width="502" alt="image" src="https://user-images.githubusercontent.com/62010539/229723260-daf5befd-0834-465a-8ed7-5d488a4783d5.png">
 
