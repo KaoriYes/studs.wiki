@@ -1,11 +1,11 @@
-# Studs displayen & liken feature
+# 💡 Studs displayen & liken feature
 
 ![feature](https://user-images.githubusercontent.com/60386159/229960822-47702623-fba0-4e7d-a4b0-45a73f26171f.png)
 
 Een Stud is een woord die opgemaakt is voor onze applicatie, het is een verkorting van Studentassistent.
 De Studs moeten binnen de applicatie natuurlijk zichtbaar zijn, zo kan een user acties uitvoeren zoals het berichten, liken of inplannen van een Stud.
 
-## Hoe werkt het?
+## ❓ Hoe werkt het?
 Laten we beginnen bij de basis, om een zogenoemde Stud in de applicatie weer te geven moet hij ergens worden opgeslagen, namelijk de _database_, we hebben gekozen om MongoDB **zonder** Mongoose te gebruiken
 
 ![database](https://user-images.githubusercontent.com/60386159/229958056-17f7a964-6b21-4a13-8dcc-19d14208f550.png)
@@ -24,7 +24,7 @@ Vakken is een array waar de aangeboden vakken zich in bevinden, het is een array
 * `liked (boolean)`
 liked is de key die ik gebruik om de Stud te kunnen liken, het is een boolean omdat het maar 2 waardes kan hebben, namelijk true of false.
 
-## Templating (EJS)
+## 🖼 Templating (EJS)
 We hebben er voor gekozen om EJS te gebruiken in het team, de primaire reden hiervoor was omdat iedereen EJS voorheen had gebruikt, daar viel dus weinig in te discusseren.
 
 ![code studslist](https://user-images.githubusercontent.com/60386159/229961276-bb6d08fa-fc93-4763-bc3e-1b785dc9509c.png)
@@ -37,5 +37,25 @@ De profielfotos heb ik opgeslagen in public/img met dezelfde naam als de studs.s
 
 Om alsnog semantische html te behouden moest ik creatief zijn om geen div's te gebruiken met styling, daarom heb ik sections en articles gebruikt.
 
-In de article geven we direct alle details buiten de foto om. in de eerste `<h3>` zit de `<%= stud.studsnaam %>`
+In de article geven we direct alle details buiten de foto om.
+Hier geven wij de elementen aan en gebruiken we EJS voor het weergeven van de data uit de database.
 
+### Geliked Studs
+
+verschil tussen matchpage en likedstuds
+
+blank state likedStuds
+
+sidebar & header partial
+
+## ♥ Liken
+
+server.js route
+post method
+
+unliken
+
+## Styling
+
+bespreking team
+css laten zien
