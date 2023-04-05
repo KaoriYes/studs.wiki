@@ -40,6 +40,8 @@ Om alsnog semantische html te behouden moest ik creatief zijn om geen div's te g
 In de article geven we direct alle details buiten de foto om.
 Hier geven wij de elementen aan en gebruiken we EJS voor het weergeven van de data uit de database.
 
+## Integratie filters
+
 ### Geliked Studs
 
 verschil tussen matchpage en likedstuds
