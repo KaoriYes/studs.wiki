@@ -7,14 +7,7 @@ We hebben een aantal dingen onderzocht om de performance te verbeteren:
 - De grootte van de HTML (```minify``` en ```gzip```)
 - De snelheid van de applicatie (```Lighthouse```)
 
-## De grootte van de afbeeldingen (compressie)
--- TBA --
-## De grootte van de CSS 
--- TBA --
-## De grootte van de Javascript
--- TBA --
-## De grootte van de HTML
--- TBA --
-## De snelheid van de applicatie
--- TBA --
+We willen de performance verbeteren door minder mb's naar de gebruiker te sturen. Hierdoor hoeft de gebruiker minder te laden en wordt de laadtijd van de applicatie dus korter. Ofwel een winwin.
+## Gzip
+
 
