@@ -39,3 +39,5 @@ myApp/
   │   └── chat.js
   ├── app.js
   └── package.json
+
+<img width="236" alt="image" src="https://user-images.githubusercontent.com/62010539/230428129-e1f04b36-ddf3-481d-8752-30140a3a1d0a.png">
