@@ -10,7 +10,7 @@ MVC is een veelgebruikt ontwerppatroon in de softwareontwikkeling dat staat voor
 
 Het doel van het MVC-ontwerppatroon is om de verschillende delen van een toepassing te scheiden en zo de ontwikkeling, het onderhoud en de uitbreiding ervan gemakkelijker te maken. Door de delen apart te ontwikkelen en te testen, wordt de toepassing modulair en flexibeler. Zo kunnen updates in het ene deel van de toepassing worden doorgevoerd, zonder dat dit invloed heeft op de andere delen. Al met al zorgt het MVC-ontwerppatroon dus voor meer structuur en overzicht in de softwareontwikkeling.
 
-## Voorbeeld
+## Onze applicatie
 
 Voor de overzichtelijkheid hebben we routes gebruikt. Hieronder is een overzicht te zien hoe we dit hebben gesorteerd in mappen. Het gebruik van gzip is dus een methode om bestanden te comprimeren om zo de grootte te verkleinen. Gzip wordt vaak gebruikt bij het verzenden van bestanden via het internet om de tijdduur te verkleinen van het wachten. Ook wordt de server dan minder belast.
 
