@@ -36,7 +36,5 @@ De "routes" map bevat JavaScript-bestanden die de routing van de applicatie defi
 
 ### Algemeen
 
-De "app.js" file bevat .....
-
-Het "package.json" bestand bevat de metadata van de applicatie ....
+Het "package.json" bestand bevat de metadata van de applicatie, ook staan hier alle dependencies met de huidige versie.
 
