@@ -59,8 +59,15 @@ Daarom moeten we ook de selectedVakken meegeven in de render zodat we die kunnen
 
 ![image](https://user-images.githubusercontent.com/60386159/230385300-5b29d7c2-3de9-457c-a90b-6be3bf93dc42.png)
 
+Deze vaknamen moeten we natuurlijk ook displayen in de pagina zelf.
 
-## Integratie User
+![image](https://user-images.githubusercontent.com/60386159/230387544-6e496360-96b9-4167-9849-2340ed66074d.png)
+
+![image](https://user-images.githubusercontent.com/60386159/230387613-96e43938-e65d-46e6-893b-04322f0877b1.png)
+
+
+
+## Integratie User session
 
 Zoals in de foto hierboven te zien is wordt er ook een user meegegeven.
 
@@ -72,14 +79,36 @@ in de `sidebar.ejs` moeten we de user displayen:
 
 ![image](https://user-images.githubusercontent.com/60386159/230385942-cd1f59e1-e29e-4cf1-bfc0-d7d05de1f2b5.png)
 
+![image](https://user-images.githubusercontent.com/60386159/230387378-4a7f25bc-282f-4ea0-ac73-523965599ab8.png)
+
+## Geliked Studs
+
+Om het makkelijk te houden heb ik de geliked studs een eigen pagina gegeven. Hier kunnen we simpelweg kijken naar een value van `Studs`
+
+![image](https://user-images.githubusercontent.com/60386159/230388066-6a8c54f7-ec09-46e7-994a-6da7c9b6dae3.png)
+
+Hierdoor filteren we eigenlijk op de Studs zelf, dit heeft dus niks met de filter te maken van vakken.
+
+![image](https://user-images.githubusercontent.com/60386159/230388276-3435b8b7-0686-4b18-8a2e-949f21c21008.png)
+
+Dit is hoe het er uit ziet in de webpagine.
+
+![image](https://user-images.githubusercontent.com/60386159/230388509-4f0ec832-b7aa-4d78-bd1e-fa0ad23deb52.png)
+
+### Blank State likedStuds
+
+Als er geen Studs zijn geliked, moeten we de gebruiker een blank state geven. Dit heb ik via EJS gedaan.
+
+![image](https://user-images.githubusercontent.com/60386159/230388751-3fff98bf-8f90-41e4-bfbf-f479fc5ef78d.png)
+
+Op de conditie dat er geen Studs gevonden zijn wordt er een `<p>` gedisplayed.
+Dit is hoe het er uit ziet in de browser:
+
+![image](https://user-images.githubusercontent.com/60386159/230389149-391ea942-da0e-4770-8e0b-0a5869ed5796.png)
 
 
 
-### Geliked Studs
 
-verschil tussen matchpage en likedstuds
-
-blank state likedStuds
 
 sidebar & header partial
 
