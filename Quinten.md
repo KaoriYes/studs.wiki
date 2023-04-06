@@ -118,3 +118,51 @@ Dit was nieuw, maar niet super ingewikkeld, het was een leuk ding om toe te voeg
      }
     }
     });
+
+
+## Sessions
+Dit was iets ingewikkelder en ik heb ook wat hulp gehad van Filippe de student assistent. Maar voornamelijk om een foutje te vinden. Daarnaast werkt het verder allemaal goed. 
+ [Wiki over Sessions](https://github.com/KaoriYes/studs/wiki/Sessions)
+### Authentificatie
+Ik heb een authentificatie gedaan waarbij je alleen op specifieke pagina's kan komen als je bent ingelogd. Dit heb ik gedaan door een if statement te maken die kijkt of je bent ingelogd. Als je niet bent ingelogd wordt je naar de login pagina gestuurd.
+
+Ook heb je dat als je al ingelogd bent dat je sommige pagina's niet kan openen, waaronder bijvoorbeeld de login pagina.
+ ### server.js
+    const store = new MongoDBSession({
+    uri: uri,
+    collection: "col_sessions",
+     databaseName: "studsdb",
+    });
+    const secret = process.env.SECRET;
+    const session1 = session({
+     secret: secret,
+      cookie: {
+        maxAge: 2592000000
+      },
+     resave: false,
+     saveUninitialized: false,
+     store: store,
+    })
+    app.use(session1);
+
+    // session auth
+    const checkLogin = (req, res, next) => {
+    if (req.session.user) {
+      next();
+    } else {
+        res.redirect("/preRegister");
+     }
+    };
+
+    const checkLoggedin = (req, res, next) => {
+      if (req.session.user) {
+        res.redirect("back");
+     } else {
+       next();
+     }
+    };
+
+
+## Tevreden
+
+Als leider merkte ik dat er soms wat overzicht verloor en dat het zicht op doel iets vertroebelde, of hoop niet te vinden was. Waar ik dan ook persoonlijk erg tevreden over ben, is dat ik toch iedereen kon motiveren om te blijven zoeken en er van te genieten. "Het hoeft niet perfect te zijn", was een zin die ik genoeg gezegd heb en die ik zelf ook vaak tegen mezelf moest zeggen. Het is niet perfect, maar voor de drie weken tijd ben ik erg trots op het team en het resultaat.
