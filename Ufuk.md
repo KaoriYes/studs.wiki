@@ -106,18 +106,13 @@ Dit is hoe het er uit ziet in de browser:
 
 ![image](https://user-images.githubusercontent.com/60386159/230389149-391ea942-da0e-4770-8e0b-0a5869ed5796.png)
 
+We gebruiken een sidebar partial en een header partial omdat deze niet veranderen en inprincipe statisch kunnen blijven
+
+![image](https://user-images.githubusercontent.com/60386159/230392349-b3584ce0-adb1-4eb4-ae89-efcaf86b0702.png)
+
+## ♥ Liken & unliken
 
 
-
-
-sidebar & header partial
-
-## ♥ Liken
-
-server.js route
-post method
-
-unliken
 
 ## Styling
 
