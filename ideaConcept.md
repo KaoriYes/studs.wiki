@@ -13,18 +13,21 @@ De voornaamste functies van de applicatie zijn:
 
 # De Technologie
 De technologie die we gebruiken is:
-* Node.js
-* Express
-* MongoDB
-* EJS
-* Socket.io
-* Multer
-* Body-parser
-* Dotenv
-* Request
-* Nodemon
-* Eslint
-* Beautify
-* Git
-* Github
+*     bcrypt: version 5.1.0
+*     bcryptjs: version 2.4.3
+*     bluebird: version 3.7.2
+*     body-parser: version 1.20.2
+*     dotenv: version 16.0.3
+*     ejs: version 3.1.9
+*     express: version 4.18.2
+*     express-mongodb-session: version 3.2.1
+*     express-session: version 1.17.3
+*     express-socket.io-session: version 1.3.5
+*     method-override: version 3.0.0
+*     mongodb: version 5.1.0
+*     mongoose: version 7.0.3
+*     multer: version 1.4.5-lts.1
+*     nodemon: version 2.0.22
+*     path: version 0.12.7
+*     socket.io: version 4.6.1
 
