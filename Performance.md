@@ -19,6 +19,7 @@ Het gebruiken van Gzip maakt webpagina's sneller en makkelijker om te zien, omda
 
 Gzip is een open standaard en werkt op veel verschillende soorten computers en telefoons. De meeste webbrowsers zoals Chrome, Firefox, Safari en Edge kunnen ook overweg met Gzip.
 
+
 ![image](https://user-images.githubusercontent.com/62010539/230436240-df7faa54-dea8-4093-a172-92e6217ee57e.png)
 
 
