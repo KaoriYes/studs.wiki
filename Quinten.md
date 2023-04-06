@@ -83,9 +83,9 @@ Dit was nieuw, maar niet super ingewikkeld, het was een leuk ding om toe te voeg
 
 ### Server.js   
     app.post("/login", async (req, res) => {
-  res.locals.title = "Login";
-  // get form data and requested email from db
-  const {
+     res.locals.title = "Login";
+     // get form data and requested email from db
+     const {
     email,
     password
   } = req.body;
@@ -117,4 +117,4 @@ Dit was nieuw, maar niet super ingewikkeld, het was een leuk ding om toe te voeg
       console.log("Incorrect  password");
     }
   }
-});
+    });
