@@ -11,33 +11,4 @@ We willen de performance verbeteren door minder mb's naar de gebruiker te sturen
 
 ## Gzip
 
-myApp/
-  ├── controllers/
-  │   ├── dashboardController.js
-  │   ├── loginController.js
-  │   ├── filterController.js
-  │   ├── themeController.js
-  │   └── chatController.js
-  ├── models/
-  │   └── user.js
-  ├── views/
-  │   ├── dashboard/
-  │   │   └── index.ejs
-  │   ├── login/
-  │   │   └── index.ejs
-  │   ├── filter/
-  │   │   └── index.ejs
-  │   ├── theme/
-  │   │   └── index.ejs
-  │   └── chat/
-  │       └── index.ejs
-  ├── routes/
-  │   ├── dashboard.js
-  │   ├── login.js
-  │   ├── filter.js
-  │   ├── theme.js
-  │   └── chat.js
-  ├── app.js
-  └── package.json
-
 <img width="236" alt="image" src="https://user-images.githubusercontent.com/62010539/230428129-e1f04b36-ddf3-481d-8752-30140a3a1d0a.png">
