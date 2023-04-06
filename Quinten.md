@@ -1,1 +1,77 @@
 # Registreren, inloggen en sessions in StudS
+Mijn function in StudS is om de gebruikers te registreren, in te loggen en de sessies te beheren. Dit is een extensie van de A1, waarbij ik me heb gefocust op het registreren van een gebruiker. Ik heb bij de A2/StudS dus het inloggen en de sessions geregeld.
+
+## Team leider
+Bij de eerste dag werd ik soort van per ongeluk de teamleider, toen ik de github Repo had gemaakt. Ik heb deze taak toen gelijk serieus genomen en alle afspraken met iedereen besproken, hier vielen dus ook de regels en deadlines onder. Dit ging allemaal behoorlijk goed,
+de taken zijn allemaal goed verdeeld en iedereen heeft zijn taak goed uitgevoerd. Ik heb ook de code van iedereen bekeken en gekeken of er nog dingen verbeterd konden worden. Dit was ook het geval, maar dit was niet zo erg, omdat iedereen zijn taak goed had uitgevoerd. 
+### Mergen
+Ik hoorde van eigenlijk iedereen dat mergen veel problemen zou veroorzaken, dus maakte ik me hier wel zorgen om. Ik vond het spannend, maar door een goede tip hebben we eerst naar een devBranch gemerged. Ik ben ongelofelik trots op iedereen, want doordat iedereen de regels en standaarden goed volgden is er geen enkel probleem geweest met mergen. Ik ben bij elke merge geweest en alles ging goed!
+
+## Registreren
+Dit is eigenelijk een letterlijke kopie van A1, alleen het design was iets anders. 
+Ik heb hierbij het design niet helemaal opgevolgd, want ik was er niet helemaal mee eens en heb het iets practischer gemaakt. 
+![Alt text](../../../../var/folders/tr/dklkxkz56k78f6x9vl5f68q00000gp/T/TemporaryItems/NSIRD_screencaptureui_3Yq1M5/Screenshot%202023-04-06%20at%2014.29.54.png)
+
+![Alt text](../../../../var/folders/tr/dklkxkz56k78f6x9vl5f68q00000gp/T/TemporaryItems/NSIRD_screencaptureui_h9It0j/Screenshot%202023-04-06%20at%2014.30.20.png)
+
+![Alt text](../../../../var/folders/tr/dklkxkz56k78f6x9vl5f68q00000gp/T/TemporaryItems/NSIRD_screencaptureui_RMFKyv/Screenshot%202023-04-06%20at%2014.30.45.png)
+
+### Sever.js
+    app.post("/studentRegister", async (req, res) => {
+    const name = req.body.name;
+    
+    const surname = req.body.surname;
+    const email = req.body.email;
+    const password = req.body.password;
+    const secondpassword = req.body.confirm_password;
+    const leerjaar = req.body.leerjaar;
+
+       if (password !== secondpassword) {
+          res.render("studentRegister.ejs", {
+         title: "Student Register",
+          subtitle: "Password does NOT match!",
+      });
+      } else if (
+     !name ||
+      !surname ||
+     !email ||
+       !password ||
+      !secondpassword ||
+      !leerjaar
+    ) {
+      res.render("studentRegistrer.ejs", {
+        title: "Student Register",
+         subtitle: "Please fill in all fields!",
+       });
+     } else {
+        const hashedpw = await bcrypt.hash(password, saltRounds);
+      var userdata = {
+         name,
+         surname,
+         hashedpw,
+         email,
+         leerjaar,
+         selectedVakken: "",
+         // no need for : value if key and value are the same
+       };
+
+       collectionUsers.insertOne(userdata, function (err) {
+         if (err) {
+           throw err;
+          } else {}
+       });
+       const requestedUser = await collectionUsers.findOne({
+         email
+        });
+       console.log(requestedUser);
+       req.session.authenticated = true;
+       req.session.user = {
+         email,
+         id: requestedUser._id,
+        name: requestedUser.name,
+       };
+       req.session.save();
+
+       res.redirect("/filter");
+      }
+    });
