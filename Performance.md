@@ -10,5 +10,5 @@ We hebben een aantal dingen onderzocht om de performance te verbeteren:
 We willen de performance verbeteren door minder mb's naar de gebruiker te sturen. Hierdoor hoeft de gebruiker minder te laden en wordt de laadtijd van de applicatie dus korter. Ofwel een winwin.
 
 ## Gzip
-
+Voor de overzichtelijkheid hebben we routes gebruikt. Hieronder is een overzicht te zien hoe we dit hebben gesorteerd in mappen.
 <img width="236" alt="image" src="https://user-images.githubusercontent.com/62010539/230428129-e1f04b36-ddf3-481d-8752-30140a3a1d0a.png">
