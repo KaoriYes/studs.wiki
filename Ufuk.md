@@ -40,7 +40,7 @@ Om alsnog semantische html te behouden moest ik creatief zijn om geen div's te g
 In de article geven we direct alle details buiten de foto om.
 Hier geven wij de elementen aan en gebruiken we EJS voor het weergeven van de data uit de database.
 
-## Integratie filters
+## 💻 Integratie filters
 
 Om de filters van de vakken te laten werken moest Bart zijn feature implementeren in mijn code. Bart zijn feature gebruikt een **POST** method om op de geselecteerde vakken te filteren. 
 
@@ -67,7 +67,7 @@ Deze vaknamen moeten we natuurlijk ook displayen in de pagina zelf.
 
 
 
-## Integratie User session
+## ⚙ Integratie User session
 
 Zoals in de foto hierboven te zien is wordt er ook een user meegegeven.
 
@@ -95,7 +95,7 @@ Dit is hoe het er uit ziet in de webpagine.
 
 ![image](https://user-images.githubusercontent.com/60386159/230388509-4f0ec832-b7aa-4d78-bd1e-fa0ad23deb52.png)
 
-### Blank State likedStuds
+### 📄 Blank State likedStuds
 
 Als er geen Studs zijn geliked, moeten we de gebruiker een blank state geven. Dit heb ik via EJS gedaan.
 
@@ -112,9 +112,22 @@ We gebruiken een sidebar partial en een header partial omdat deze niet verandere
 
 ## ♥ Liken & unliken
 
+de `col_studs` heeft een key genaamd `liked`, dit is een boolean wat betekent dat het alleen true of false kan zijn.
 
+Om te liken gebruiken we een `POST` method zodat de functie volledig client sided werkt.
 
-## Styling
+![image](https://user-images.githubusercontent.com/60386159/230393041-eb9dc501-ea5c-444c-85fd-fd0299818b0c.png)
 
-bespreking team
-css laten zien
+We updaten de liked key naar true in de database als een user wordt geliked
+
+Dit geldt ook voor het unliken, het is inprincipe dezelfde code maar wordt de key hier naar false geupdate
+
+![image](https://user-images.githubusercontent.com/60386159/230393271-8e363078-234d-4ea0-86cd-a03a778c0534.png)
+ 
+## 👩‍🏭 Styling
+
+Om de styling straks te kunnen mergen is het noodzakelijk dat iedereen heel direct de elementen styled voor hun eigen pagina
+
+![image](https://user-images.githubusercontent.com/60386159/230393591-ad38d64d-a829-4508-89a3-651518f9681f.png)
+
+We geven daarom allemaal onze sections een eigen class om de css apart te houden van elkaar hun paginas.
