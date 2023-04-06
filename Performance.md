@@ -8,6 +8,34 @@ We hebben een aantal dingen onderzocht om de performance te verbeteren:
 - De snelheid van de applicatie (```Lighthouse```)
 
 We willen de performance verbeteren door minder mb's naar de gebruiker te sturen. Hierdoor hoeft de gebruiker minder te laden en wordt de laadtijd van de applicatie dus korter. Ofwel een winwin.
+
 ## Gzip
 
-
+myApp/
+  ├── controllers/
+  │   ├── dashboardController.js
+  │   ├── loginController.js
+  │   ├── filterController.js
+  │   ├── themeController.js
+  │   └── chatController.js
+  ├── models/
+  │   └── user.js
+  ├── views/
+  │   ├── dashboard/
+  │   │   └── index.ejs
+  │   ├── login/
+  │   │   └── index.ejs
+  │   ├── filter/
+  │   │   └── index.ejs
+  │   ├── theme/
+  │   │   └── index.ejs
+  │   └── chat/
+  │       └── index.ejs
+  ├── routes/
+  │   ├── dashboard.js
+  │   ├── login.js
+  │   ├── filter.js
+  │   ├── theme.js
+  │   └── chat.js
+  ├── app.js
+  └── package.json
