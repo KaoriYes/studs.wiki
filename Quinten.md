@@ -12,7 +12,7 @@ Dit is eigenelijk een letterlijke kopie van A1, alleen het design was iets ander
 Ik heb hierbij het design niet helemaal opgevolgd, want ik was er niet helemaal mee eens en heb het iets practischer gemaakt. 
 ![Alt text](../../../../var/folders/tr/dklkxkz56k78f6x9vl5f68q00000gp/T/TemporaryItems/NSIRD_screencaptureui_3Yq1M5/Screenshot%202023-04-06%20at%2014.29.54.png)
 
-![Alt text](../../../../var/folders/tr/dklkxkz56k78f6x9vl5f68q00000gp/T/TemporaryItems/NSIRD_screencaptureui_h9It0j/Screenshot%202023-04-06%20at%2014.30.20.png)
+
 
 ![Alt text](../../../../var/folders/tr/dklkxkz56k78f6x9vl5f68q00000gp/T/TemporaryItems/NSIRD_screencaptureui_RMFKyv/Screenshot%202023-04-06%20at%2014.30.45.png)
 
@@ -75,3 +75,46 @@ Ik heb hierbij het design niet helemaal opgevolgd, want ik was er niet helemaal 
        res.redirect("/filter");
       }
     });
+
+## Inloggen
+Dit was nieuw, maar niet super ingewikkeld, het was een leuk ding om toe te voegen. Het lastige was voornamelijk de sessions, maar dit is uiteraard ook gelukt.
+
+![Alt text](../../../../var/folders/tr/dklkxkz56k78f6x9vl5f68q00000gp/T/TemporaryItems/NSIRD_screencaptureui_h9It0j/Screenshot%202023-04-06%20at%2014.30.20.png)
+
+### Server.js   
+    app.post("/login", async (req, res) => {
+  res.locals.title = "Login";
+  // get form data and requested email from db
+  const {
+    email,
+    password
+  } = req.body;
+  const requestedUser = await collectionUsers.findOne({
+    email
+  });
+  console.log(requestedUser);
+
+  // --- check if login is valid ---
+  if (requestedUser) {
+    // check db for input email and compare passwords > if match log in user
+    const isMatch = await bcrypt.compare(password, requestedUser.hashedpw);
+    if (isMatch) {
+      req.session.authenticated = true;
+      req.session.user = {
+        email,
+        id: requestedUser._id,
+        name: requestedUser.name,
+      };
+      req.session.save();
+      res.redirect("/filter");
+      // console.log(session);
+    } else {
+      // if password incorrect
+      res.render("preRegister", {
+        email: req.body.email,
+        error: "Incorrect email or password",
+      });
+      console.log("Incorrect  password");
+    }
+  }
+});
