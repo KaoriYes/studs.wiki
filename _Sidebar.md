@@ -10,7 +10,6 @@
 
 ## Configuration
 * [Rules](https://github.com/KaoriYes/studs/wiki/Rules-and-Regulations)
-* [Requirements](https://github.com/KaoriYes/studs/wiki/Requirements)
 
 ## Server side
 * [Templating engine](https://github.com/KaoriYes/studs/wiki/templating-engine)
