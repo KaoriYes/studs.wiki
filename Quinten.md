@@ -88,33 +88,33 @@ Dit was nieuw, maar niet super ingewikkeld, het was een leuk ding om toe te voeg
      const {
     email,
     password
-  } = req.body;
-  const requestedUser = await collectionUsers.findOne({
-    email
-  });
-  console.log(requestedUser);
+    } = req.body;
+    const requestedUser = await collectionUsers.findOne({
+      email
+    });
+    console.log(requestedUser);
 
-  // --- check if login is valid ---
-  if (requestedUser) {
-    // check db for input email and compare passwords > if match log in user
-    const isMatch = await bcrypt.compare(password, requestedUser.hashedpw);
-    if (isMatch) {
-      req.session.authenticated = true;
-      req.session.user = {
-        email,
-        id: requestedUser._id,
-        name: requestedUser.name,
-      };
-      req.session.save();
-      res.redirect("/filter");
-      // console.log(session);
+    // --- check if login is valid ---
+    if (requestedUser) {
+      // check db for input email and compare passwords > if match log in user
+      const isMatch = await bcrypt.compare(password, requestedUser.hashedpw);
+      if (isMatch) {
+       req.session.authenticated = true;
+       req.session.user = {
+         email,
+         id: requestedUser._id,
+         name: requestedUser.name,
+          };
+         req.session.save();
+          res.redirect("/filter");
+          // console.log(session);
     } else {
-      // if password incorrect
-      res.render("preRegister", {
-        email: req.body.email,
-        error: "Incorrect email or password",
-      });
-      console.log("Incorrect  password");
+          // if password incorrect
+        res.render("preRegister", {
+         email: req.body.email,
+         error: "Incorrect email or password",
+       });
+          console.log("Incorrect  password");
+     }
     }
-  }
     });
