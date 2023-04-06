@@ -28,7 +28,14 @@ De "models" map bevat JavaScript-bestanden die de modellen van de applicatie def
 
 ### Views
 
-De "views" map bevat sjablonen die worden gebruikt om de HTML-output te genereren die naar de client wordt verzonden (client side). Elke submap in de "views" map vertegenwoordigt een specifieke functie van de applicatie, zoals dashboard (Ufuk), inloggen (Quinten), filteren (Bart), thema (Ali) en chat (Sven). Elke submap bevat op zijn beurt het bestand met de naam "index.ejs".
+De "views" map bevat sjablonen die worden gebruikt om de HTML-output te genereren die naar de client wordt verzonden (client side). Elke submap in de "views" map vertegenwoordigt een specifieke functie van de applicatie, zoals: 
+- dashboard (Ufuk)
+- inloggen (Quinten)
+- filteren (Bart)
+- thema (Ali)
+- chat (Sven). 
+
+Elke submap bevat op zijn beurt het bestand met de naam "index.ejs".
 
 ### Routes
 
