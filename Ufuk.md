@@ -42,6 +42,39 @@ Hier geven wij de elementen aan en gebruiken we EJS voor het weergeven van de da
 
 ## Integratie filters
 
+Om de filters van de vakken te laten werken moest Bart zijn feature implementeren in mijn code. Bart zijn feature gebruikt een **POST** method om op de geselecteerde vakken te filteren. 
+
+Deze geselecteerde vakken geven we mee aan mijn MatchPage.ejs:
+
+![image](https://user-images.githubusercontent.com/60386159/230384277-8c5f214b-1ebe-49ef-9ac9-300cf781fe85.png)
+
+De challenge hier is dat Bart zijn filter vakken in een andere collection zitten dan de Studs met de aangeboden vakken.
+We moeten daarom controlleren op gelijkheid van de vaknamen.
+
+![image](https://user-images.githubusercontent.com/60386159/230384716-21dd84bf-689a-4a55-a8e4-435b7e28e9be.png)
+
+Met dit stukje code kijken we of de `selectedVakken` in `selectedStuds` bestaat. Hierdoor kunnen we filteren met welke studenten worden weergeven.
+
+Daarom moeten we ook de selectedVakken meegeven in de render zodat we die kunnen gebruiken voor de selectedStuds:
+
+![image](https://user-images.githubusercontent.com/60386159/230385300-5b29d7c2-3de9-457c-a90b-6be3bf93dc42.png)
+
+
+## Integratie User
+
+Zoals in de foto hierboven te zien is wordt er ook een user meegegeven.
+
+De user feature komt vanuit Quinten, deze moeten we integreren in de sidebar.ejs partial.
+
+![image](https://user-images.githubusercontent.com/60386159/230385799-2d61e359-5b23-4ada-8888-8d12c9908ae8.png)
+
+in de `sidebar.ejs` moeten we de user displayen:
+
+![image](https://user-images.githubusercontent.com/60386159/230385942-cd1f59e1-e29e-4cf1-bfc0-d7d05de1f2b5.png)
+
+
+
+
 ### Geliked Studs
 
 verschil tussen matchpage en likedstuds
